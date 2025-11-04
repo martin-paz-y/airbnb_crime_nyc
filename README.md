@@ -95,10 +95,4 @@ Safety (crime rates)
 
 Quality of life indicators
 
-👩‍💻 Authors & Contributions
-
-Data Cleaning: nycp.ipynb
-
-SQL Integration & Modeling: final table plus.sql
-
-Visualization & Reporting: data_visualization.ipynb
+SafeScore
